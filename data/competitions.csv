@@ -1,18 +1,18 @@
 key,api_id,player,club,competition,club_or_national_team,category,minutes,matches,starts,rating,goals,assists,yellow,red,coverage
 Archie Brown|Fenerbahçe,3402637685,Archie Brown,Fenerbahçe,Süper Lig,Fenerbahçe,Kulüp,701,9,8,6.97,0,1,1,0,122/126 maç (kısmi)
-Archie Brown|Fenerbahçe,3402637685,Archie Brown,Fenerbahçe,Şampiyonlar Ligi,Fenerbahce,Kulüp,867,10,9,7.03,3,2,3,0,GOAL API — veri bulunan maçlar
+Archie Brown|Fenerbahçe,3402637685,Archie Brown,Fenerbahçe,Şampiyonlar Ligi,Fenerbahce,Kulüp,870,10,9,7.03,3,2,4,0,GOAL API — veri bulunan maçlar
 Emin Bayram|Başakşehir,1369695651,Emin Bayram,Başakşehir,Süper Lig,Başakşehir,Kulüp,980,12,12,6.88,1,0,0,0,122/126 maç (kısmi)
 Emin Bayram|Başakşehir,1369695651,Emin Bayram,Başakşehir,Konferans Ligi,Basaksehir,Kulüp,184,2,2,7.5,1,0,0,0,GOAL API — veri bulunan maçlar
 Wagner Pina|Trabzonspor,1353265918,Wagner Pina,Trabzonspor,Süper Lig,Trabzonspor,Kulüp,1107,13,12,7.17,1,3,0,0,122/126 maç (kısmi)
-Wagner Pina|Trabzonspor,1353265918,Wagner Pina,Trabzonspor,Konferans Ligi,Trabzonspor,Kulüp,290,4,3,7.08,0,0,0,0,GOAL API — veri bulunan maçlar
+Wagner Pina|Trabzonspor,1353265918,Wagner Pina,Trabzonspor,Konferans Ligi,Trabzonspor,Kulüp,384,5,4,7.2,0,0,0,0,GOAL API — veri bulunan maçlar
 Wagner Pina|Trabzonspor,1353265918,Wagner Pina,Trabzonspor,Afrika Uluslar Kupası Elemeleri,Cape Verde,Millî takım,180,2,2,6.0,0,0,0,0,GOAL API — veri bulunan maçlar
 Ousmane Diabate|Gençlerbirliği,4142042117,Ousmane Diabate,Gençlerbirliği,Süper Lig,Gençlerbirliği,Kulüp,865,11,10,6.81,1,1,5,0,122/126 maç (kısmi)
 Ousmane Diabate|Gençlerbirliği,4142042117,Ousmane Diabate,Gençlerbirliği,Afrika Uluslar Kupası Elemeleri,Guinea,Millî takım,319,4,3,6.83,0,0,0,0,GOAL API — veri bulunan maçlar
 Serhat Öztaşdelen|Kocaelispor,192888559,Serhat Öztaşdelen,Kocaelispor,Süper Lig,Kocaelispor,Kulüp,1269,14,14,7.11,0,0,2,0,122/126 maç (kısmi)
 Chibuike Nwaiwu|Trabzonspor,1137974350,Chibuike Nwaiwu,Trabzonspor,Süper Lig,Trabzonspor,Kulüp,1167,13,13,7.38,1,1,4,0,122/126 maç (kısmi)
-Chibuike Nwaiwu|Trabzonspor,1137974350,Chibuike Nwaiwu,Trabzonspor,Konferans Ligi,Trabzonspor,Kulüp,180,2,2,7.75,0,0,1,0,GOAL API — veri bulunan maçlar
+Chibuike Nwaiwu|Trabzonspor,1137974350,Chibuike Nwaiwu,Trabzonspor,Konferans Ligi,Trabzonspor,Kulüp,191,3,2,7.47,0,0,1,0,GOAL API — veri bulunan maçlar
 Junior Olaitan|Beşiktaş,228497691,Junior Olaitan,Beşiktaş,Süper Lig,Beşiktaş,Kulüp,765,12,9,7.13,1,2,0,0,122/126 maç (kısmi)
-Junior Olaitan|Beşiktaş,228497691,Junior Olaitan,Beşiktaş,Avrupa Ligi,Besiktas,Kulüp,319,5,3,7.5,3,3,1,0,GOAL API — veri bulunan maçlar
+Junior Olaitan|Beşiktaş,228497691,Junior Olaitan,Beşiktaş,Avrupa Ligi,Besiktas,Kulüp,337,6,3,7.4,3,3,1,0,GOAL API — veri bulunan maçlar
 Junior Olaitan|Beşiktaş,228497691,Junior Olaitan,Beşiktaş,Afrika Uluslar Kupası Elemeleri,Benin,Millî takım,258,4,4,7.22,0,1,2,0,GOAL API — veri bulunan maçlar
 Josafat Mendes|Samsunspor,3442618326,Josafat Mendes,Samsunspor,Süper Lig,Samsunspor,Kulüp,1208,14,14,6.66,1,2,2,1,122/126 maç (kısmi)
 Taha Altıkardeş|Göztepe,4196759639,Taha Altıkardeş,Göztepe,Süper Lig,Göztepe,Kulüp,1190,13,13,6.68,0,0,2,0,122/126 maç (kısmi)
@@ -37,7 +37,7 @@ Rajmund Tóth|Konyaspor,2594401669,Rajmund Tóth,Konyaspor,UEFA Uluslar Ligi,Hun
 Richard Akonnor|Göztepe,3594082600,Richard Akonnor,Göztepe,Süper Lig,Göztepe,Kulüp,993,12,11,7.24,0,0,1,0,122/126 maç (kısmi)
 Ayberk Karapo|Kasımpaşa,4031357219,Ayberk Karapo,Kasımpaşa,Süper Lig,Kasımpaşa,Kulüp,890,13,10,7.11,0,0,4,0,122/126 maç (kısmi)
 İlhan Fakılı|Beşiktaş,2650472675,İlhan Fakılı,Beşiktaş,Süper Lig,Beşiktaş,Kulüp,358,10,2,6.98,1,1,2,0,122/126 maç (kısmi)
-İlhan Fakılı|Beşiktaş,2650472675,İlhan Fakılı,Beşiktaş,Avrupa Ligi,Besiktas,Kulüp,319,5,4,7.1,1,1,0,0,GOAL API — veri bulunan maçlar
+İlhan Fakılı|Beşiktaş,2650472675,İlhan Fakılı,Beşiktaş,Avrupa Ligi,Besiktas,Kulüp,375,6,4,7.07,1,1,0,0,GOAL API — veri bulunan maçlar
 İlhan Fakılı|Beşiktaş,2650472675,İlhan Fakılı,Beşiktaş,UEFA Uluslar Ligi,Turkey,Millî takım,47,2,0,7.0,0,0,0,0,GOAL API — veri bulunan maçlar
 David Costa|Eyüpspor,870452415,David Costa,Eyüpspor,Süper Lig,Eyüpspor,Kulüp,932,13,11,6.54,0,1,3,1,122/126 maç (kısmi)
 Ahmed Abdullahi|Eyüpspor,2145128981,Ahmed Abdullahi,Eyüpspor,Süper Lig,Eyüpspor,Kulüp,687,10,9,6.39,2,0,1,1,122/126 maç (kısmi)
@@ -62,9 +62,9 @@ Saba Kharebashvili|Başakşehir,2427763407,Saba Kharebashvili,Başakşehir,UEFA 
 Rafael Luis|Gençlerbirliği,1290079721,Rafael Luis,Gençlerbirliği,Süper Lig,Gençlerbirliği,Kulüp,544,11,5,6.91,1,0,0,0,122/126 maç (kısmi)
 Adedire Mebude|Rizespor,3888739224,Adedire Mebude,Rizespor,Süper Lig,Rizespor,Kulüp,675,10,10,6.97,0,3,2,0,122/126 maç (kısmi)
 Noah Saviolo|Trabzonspor,893663708,Noah Saviolo,Trabzonspor,Süper Lig,Trabzonspor,Kulüp,664,12,8,7.12,2,2,0,0,122/126 maç (kısmi)
-Noah Saviolo|Trabzonspor,893663708,Noah Saviolo,Trabzonspor,Konferans Ligi,Trabzonspor,Kulüp,301,4,3,6.85,1,0,2,0,GOAL API — veri bulunan maçlar
+Noah Saviolo|Trabzonspor,893663708,Noah Saviolo,Trabzonspor,Konferans Ligi,Trabzonspor,Kulüp,368,5,4,6.74,1,0,2,0,GOAL API — veri bulunan maçlar
 Fabio Miretti|Beşiktaş,700266288,Fabio Miretti,Beşiktaş,Süper Lig,Beşiktaş,Kulüp,284,6,2,7.2,3,0,2,0,122/126 maç (kısmi)
-Fabio Miretti|Beşiktaş,700266288,Fabio Miretti,Beşiktaş,Avrupa Ligi,Besiktas,Kulüp,98,3,1,6.93,0,0,1,0,GOAL API — veri bulunan maçlar
+Fabio Miretti|Beşiktaş,700266288,Fabio Miretti,Beşiktaş,Avrupa Ligi,Besiktas,Kulüp,163,4,2,6.95,0,0,2,0,GOAL API — veri bulunan maçlar
 Yunus Emre Çift|Samsunspor,1244507778,Yunus Emre Çift,Samsunspor,Süper Lig,Samsunspor,Kulüp,324,6,3,6.53,0,0,1,0,122/126 maç (kısmi)
 Jakob Jessen|Kasımpaşa,209691621,Jakob Jessen,Kasımpaşa,Süper Lig,Kasımpaşa,Kulüp,407,8,4,6.56,0,0,1,0,122/126 maç (kısmi)
 Metehan Altunbaş|Kocaelispor,649494645,Metehan Altunbaş,Kocaelispor,Süper Lig,Kocaelispor,Kulüp,448,14,3,6.61,2,0,1,0,122/126 maç (kısmi)
@@ -73,7 +73,7 @@ Deniz Gül|Galatasaray,2228132786,Deniz Gül,Galatasaray,Şampiyonlar Ligi,Galat
 Deniz Gül|Galatasaray,2228132786,Deniz Gül,Galatasaray,UEFA Uluslar Ligi,Turkey,Millî takım,161,6,1,6.58,0,0,0,0,GOAL API — veri bulunan maçlar
 Alex Matos|Göztepe,2526940074,Alex Matos,Göztepe,Süper Lig,Göztepe,Kulüp,347,9,4,6.88,1,0,4,0,122/126 maç (kısmi)
 Kojo Peprah Oppong|Fenerbahçe,460847711,Kojo Peprah Oppong,Fenerbahçe,Süper Lig,Fenerbahçe,Kulüp,396,7,4,7.0,0,0,1,0,122/126 maç (kısmi)
-Kojo Peprah Oppong|Fenerbahçe,460847711,Kojo Peprah Oppong,Fenerbahçe,Şampiyonlar Ligi,Fenerbahce,Kulüp,261,4,2,6.88,0,0,0,0,GOAL API — veri bulunan maçlar
+Kojo Peprah Oppong|Fenerbahçe,460847711,Kojo Peprah Oppong,Fenerbahçe,Şampiyonlar Ligi,Fenerbahce,Kulüp,264,4,2,6.88,0,0,0,0,GOAL API — veri bulunan maçlar
 Kojo Peprah Oppong|Fenerbahçe,460847711,Kojo Peprah Oppong,Fenerbahçe,Afrika Uluslar Kupası Elemeleri,Ghana,Millî takım,235,3,3,6.67,0,0,1,0,GOAL API — veri bulunan maçlar
 Marcus Rafferty|Kasımpaşa,2311645272,Marcus Rafferty,Kasımpaşa,Süper Lig,Kasımpaşa,Kulüp,329,12,3,6.56,1,1,0,0,122/126 maç (kısmi)
 Yakup Kırtay|Erzurumspor,153609866,Yakup Kırtay,Erzurumspor,Süper Lig,Erzurumspor,Kulüp,469,8,4,6.51,0,0,0,0,122/126 maç (kısmi)
@@ -84,7 +84,7 @@ Dorgeles Nene|Fenerbahçe,1707702357,Dorgeles Nene,Fenerbahçe,Süper Lig,Fenerb
 Dorgeles Nene|Fenerbahçe,1707702357,Dorgeles Nene,Fenerbahçe,Şampiyonlar Ligi,Fenerbahce,Kulüp,140,5,1,6.58,0,0,1,0,GOAL API — veri bulunan maçlar
 Dorgeles Nene|Fenerbahçe,1707702357,Dorgeles Nene,Fenerbahçe,Afrika Uluslar Kupası Elemeleri,Mali,Millî takım,150,3,3,7.4,2,0,0,0,GOAL API — veri bulunan maçlar
 Taylan Bulut|Beşiktaş,3723921575,Taylan Bulut,Beşiktaş,Süper Lig,Beşiktaş,Kulüp,204,4,2,6.45,0,0,0,0,122/126 maç (kısmi)
-Taylan Bulut|Beşiktaş,3723921575,Taylan Bulut,Beşiktaş,Avrupa Ligi,Besiktas,Kulüp,160,2,2,6.75,0,0,0,0,GOAL API — veri bulunan maçlar
+Taylan Bulut|Beşiktaş,3723921575,Taylan Bulut,Beşiktaş,Avrupa Ligi,Besiktas,Kulüp,225,3,3,6.5,0,0,0,0,GOAL API — veri bulunan maçlar
 Emre Bilgin|Eyüpspor,1747539401,Emre Bilgin,Eyüpspor,Süper Lig,Eyüpspor,Kulüp,588,7,6,6.61,0,0,0,0,122/126 maç (kısmi)
 Serdar Saatçı|Çorum FK,2633848405,Serdar Saatçı,Çorum FK,Süper Lig,Çorum FK,Kulüp,386,5,5,6.7,0,0,1,0,122/126 maç (kısmi)
 Deniz Ertaş|Konyaspor,1528084168,Deniz Ertaş,Konyaspor,Süper Lig,Konyaspor,Kulüp,345,5,3,6.62,0,0,1,0,122/126 maç (kısmi)
@@ -101,7 +101,7 @@ Maestro|Alanyaspor,3887339612,Maestro,Alanyaspor,Süper Lig,Alanyaspor,Kulüp,58
 Maestro|Alanyaspor,3887339612,Maestro,Alanyaspor,Afrika Uluslar Kupası Elemeleri,Angola,Millî takım,88,2,1,6.9,0,0,0,0,GOAL API — veri bulunan maçlar
 Youssoufa Moukoko|Çorum FK,1666745879,Youssoufa Moukoko,Çorum FK,Süper Lig,Çorum FK,Kulüp,298,11,1,6.79,1,1,1,0,122/126 maç (kısmi)
 Ernest Poku|Beşiktaş,1099560616,Ernest Poku,Beşiktaş,Süper Lig,Beşiktaş,Kulüp,283,7,3,6.66,1,1,0,0,122/126 maç (kısmi)
-Ernest Poku|Beşiktaş,1099560616,Ernest Poku,Beşiktaş,Avrupa Ligi,Besiktas,Kulüp,125,3,1,6.8,1,1,0,0,GOAL API — veri bulunan maçlar
+Ernest Poku|Beşiktaş,1099560616,Ernest Poku,Beşiktaş,Avrupa Ligi,Besiktas,Kulüp,190,4,2,6.83,1,1,0,0,GOAL API — veri bulunan maçlar
 Lesley Ugochukwu|Galatasaray,2725297698,Lesley Ugochukwu,Galatasaray,Süper Lig,Galatasaray,Kulüp,172,8,0,6.5,0,0,0,1,122/126 maç (kısmi)
 Lesley Ugochukwu|Galatasaray,2725297698,Lesley Ugochukwu,Galatasaray,Şampiyonlar Ligi,Galatasaray,Kulüp,79,4,0,6.7,0,0,0,0,GOAL API — veri bulunan maçlar
 Arif Boşluk|Konyaspor,188098879,Arif Boşluk,Konyaspor,Süper Lig,Konyaspor,Kulüp,226,3,2,6.83,0,0,0,0,122/126 maç (kısmi)
@@ -119,7 +119,7 @@ Thiemoko Diarra|Kasımpaşa,4018709587,Thiemoko Diarra,Kasımpaşa,Süper Lig,Ka
 Emirhan Boz|Kasımpaşa,3356290342,Emirhan Boz,Kasımpaşa,Süper Lig,Kasımpaşa,Kulüp,120,6,1,6.86,0,0,1,0,122/126 maç (kısmi)
 Victor Orakpo|Gençlerbirliği,1416917873,Victor Orakpo,Gençlerbirliği,Süper Lig,Gençlerbirliği,Kulüp,97,8,0,6.27,0,0,0,0,122/126 maç (kısmi)
 Semih Kılıçsoy|Beşiktaş,3677146329,Semih Kılıçsoy,Beşiktaş,Süper Lig,Beşiktaş,Kulüp,67,2,1,6.0,0,0,0,0,122/126 maç (kısmi)
-Semih Kılıçsoy|Beşiktaş,3677146329,Semih Kılıçsoy,Beşiktaş,Avrupa Ligi,Besiktas,Kulüp,10,1,0,6.7,0,0,0,0,GOAL API — veri bulunan maçlar
+Semih Kılıçsoy|Beşiktaş,3677146329,Semih Kılıçsoy,Beşiktaş,Avrupa Ligi,Besiktas,Kulüp,14,2,0,6.7,0,0,0,0,GOAL API — veri bulunan maçlar
 Nariman Akhundzade|Erzurumspor,166009819,Nariman Akhundzade,Erzurumspor,Süper Lig,Erzurumspor,Kulüp,72,4,0,6.92,0,0,1,0,122/126 maç (kısmi)
 Moussa Diakité|Rizespor,2911374653,Moussa Diakité,Rizespor,Süper Lig,Rizespor,Kulüp,244,9,2,6.66,0,0,1,0,122/126 maç (kısmi)
 Ahmet Taha Dağbaşı|Kasımpaşa,1996404589,Ahmet Taha Dağbaşı,Kasımpaşa,Süper Lig,Kasımpaşa,Kulüp,81,4,1,6.35,0,0,0,0,122/126 maç (kısmi)
@@ -156,6 +156,6 @@ Umut Erdem|Rizespor,3471349605,Umut Erdem,Rizespor,Süper Lig,Rizespor,Kulüp,28
 Ümit Akdağ|Beşiktaş,100636596,Ümit Akdağ,Beşiktaş,Süper Lig,Beşiktaş,Kulüp,7,1,0,,0,0,0,0,122/126 maç (kısmi)
 Ümit Akdağ|Beşiktaş,100636596,Ümit Akdağ,Beşiktaş,Avrupa Ligi,Besiktas,Kulüp,78,2,1,6.5,0,0,1,1,GOAL API — veri bulunan maçlar
 Yasin Özcan|Beşiktaş,2563777035,Yasin Özcan,Beşiktaş,Süper Lig,Beşiktaş,Kulüp,7,1,0,,0,0,0,0,122/126 maç (kısmi)
-Yasin Özcan|Beşiktaş,2563777035,Yasin Özcan,Beşiktaş,Avrupa Ligi,Besiktas,Kulüp,51,1,0,6.9,0,0,0,0,GOAL API — veri bulunan maçlar
+Yasin Özcan|Beşiktaş,2563777035,Yasin Özcan,Beşiktaş,Avrupa Ligi,Besiktas,Kulüp,69,2,0,6.75,0,0,0,0,GOAL API — veri bulunan maçlar
 Yiğit Demir|Eyüpspor,704278978,Yiğit Demir,Eyüpspor,Süper Lig,Eyüpspor,Kulüp,253,3,3,6.67,0,0,1,0,122/126 maç (kısmi)
 Yiğit Efe Demir|Fenerbahçe,2384169194,Yiğit Efe Demir,Fenerbahçe,Süper Lig,Fenerbahçe,Kulüp,11,1,0,6.7,0,0,0,0,122/126 maç (kısmi)
